@@ -1,0 +1,9 @@
+.hero {
+    background: linear-gradient(180deg, #E2F2FF 0%, #FFFFFF 100%);
+    padding: 80px 0;
+}
+
+
+.h-center {
+    align-items: center;
+}

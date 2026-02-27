@@ -1,0 +1,56 @@
+/* =====================
+   SECTION NOS SERVICES
+   ===================== */
+.section-services {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* =====================
+   SECTION MÉDECIN
+   ===================== */
+.section-medecin {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.medecin-img {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+/* =====================
+   SECTION TÉMOIGNAGES
+   ===================== */
+.section-temoignages {
+  background-color: #11235b;
+  min-height: 500px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+/* =====================
+   SECTION NOS PARTENAIRES
+   ===================== */
+.section-partenaires {
+  background-color: #EBEFF3;
+  min-height: 400px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.partenaire-card {
+  background-color: #FFFFFF;
+  border: 1px solid #dee2e6;
+  padding: 1rem;
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+.footer {
+  background: linear-gradient(to right, #d5dbe2, #EBEFF3);
+  min-height: 450px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
